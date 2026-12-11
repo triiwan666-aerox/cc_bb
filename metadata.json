@@ -1,0 +1,6 @@
+{
+  "name": "SheetFlow CRM",
+  "description": "Aplikasi Web CRM modern dengan manajemen lead, laporan penjualan, serta balas WhatsApp otomatis dan terjadwal berbasis Google Sheets Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
